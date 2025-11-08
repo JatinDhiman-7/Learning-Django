@@ -6,40 +6,48 @@
     <title>Home</title>
   </head>
   <body>
-    <h1>Welcome To home page</h1>
-    <table border="2" bgcolor="red" style="text-align: center">
+    <h1 style="text-align: center; font-size: 50px; background-color: yellow">
+      **Welcome to web security Django**
+    </h1>
+    <table border="3" bgcolor="cyan" align="center" width="40%">
       <tr>
         <th>Page</th>
         <th>Refrence</th>
       </tr>
       <tr>
-        <td>Login Page</td>
-        <td><a href="">Login Page</a></td>
+        <th>UserName</th>
+        <th>{{request.user}}</th>
+      </tr>
+      <tr>
+        <th>Register Page</th>
+        <th><a href="{% url 'register' %}">Register Page</a></th>
+      </tr>
+      <tr>
+        <th>Login Page</th>
+        <th><a href="{% url 'login' %}">Login Page</a></th>
+      </tr>
+      <tr>
+        <th>Logout Page</th>
+        <th><a href="{% url 'logout' %}">Logout Page</a></th>
+      </tr>
+      <tr>
+        <th>Secure 1</th>
+        <th><a href="{% url 'secure1' %}">Secure 1</a></th>
       </tr>
 
       <tr>
-        <td>Register Page</td>
-        <td><a href="">Register Page</a></td>
+        <th>Secure 2</th>
+        <th><a href="{% url 'secure2' %}">Secure 2</a></th>
       </tr>
 
       <tr>
-        <td>Secure 1</td>
-        <td><a href="">Secure 1</a></td>
+        <th>Unsecure 1</th>
+        <th><a href="{% url 'unsecure1' %}">Unsecure 1</a></th>
       </tr>
 
       <tr>
-        <td>Secure 2</td>
-        <td><a href="">Secure 2</a></td>
-      </tr>
-
-      <tr>
-        <td>Unsecure 1</td>
-        <td><a href="">Unsecure 1</a></td>
-      </tr>
-
-      <tr>
-        <td>Unsecure 2</td>
-        <td><a href="">Unsecure 2</a></td>
+        <th>Unsecure 2</th>
+        <th><a href="{% url 'unsecure2' %}">Unsecure 2</a></th>
       </tr>
     </table>
   </body>

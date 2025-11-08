@@ -6,6 +6,12 @@
     <title>Register</title>
   </head>
   <body>
-    <h1>Welcome to register page</h1>
+    <form method="post">
+      {% csrf_token %}
+      <h1>User Registration</h1>
+      {{forms}}
+      <button type="submit">Register</button>
+      <h4><a href="{% url 'home' %}">Back to Homepage</a></h4>
+    </form>
   </body>
 </html>

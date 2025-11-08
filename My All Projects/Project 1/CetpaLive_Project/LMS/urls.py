@@ -4,11 +4,12 @@ from .views import *
 #Base URL=>>#https://127.0.0.1:80000/lmsapp/
 
 urlpatterns=[
-  path('home/',view_home),
-  path('register/',view_register),
-  path('login/',view_login),
-  path('secure1/',view_secure1),
-  path('secure2/',view_secure2),
-  path('unsecure1/',view_unsecure1),
-  path('unsecure2/',view_unsecure2),
+  path('home/',view_home,name='home'),
+  path('register/',view_register,name='register'),
+  path('login/',view_login,name='login'),
+  path('logout/',view_logout,name='logout'),
+  path('secure1/',view_secure1,name='secure1'),
+  path('secure2/',view_secure2,name='secure2'),
+  path('unsecure1/',view_unsecure1,name='unsecure1'),
+  path('unsecure2/',view_unsecure2,name='unsecure2'),
 ]

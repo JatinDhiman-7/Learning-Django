@@ -6,6 +6,15 @@
     <title>Login</title>
   </head>
   <body>
-    <h1>Welcome to login page</h1>
+    <form method="post">
+      {% csrf_token %}
+      <h1>Welcome to login page</h1>
+      UserName:
+      <input type="text" name="txtUsername" placeholder="UserName" />
+      Password:
+      <input type="password" name="txtPassword" placeholder="Password" />
+      <button type="submit">Login</button>
+      <a href="{% url 'home' %}">Back to Homepage</a>
+    </form>
   </body>
 </html>
