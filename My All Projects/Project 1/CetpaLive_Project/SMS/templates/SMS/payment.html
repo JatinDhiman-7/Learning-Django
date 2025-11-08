@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Details</title>
+  </head>
+  <body bgcolor="yellow">
+    <form method="post">
+      {% csrf_token %}
+      <h1>********Student wise Payment Details*********</h1>
+      Enter Student ID:
+      <input type="text" name="txtSid" />
+      <button>Get Payment</button>
+      <br />
+      <br />
+      <table border="3" bgcolor="pink" width="40%">
+        <tr>
+          <th>S.No.</th>
+          <th>NAME</th>
+          <th>AMOUNT</th>
+          <th>PAYMENT_MODE</th>
+          <th>PAYMENT_DATE</th>
+        </tr>
+        {% for pay in payment %}
+        <tr>
+          <td>{{forloop.counter}}</td>
+          <td>{{stu.name}}</td>
+          <td>{{pay.amount}}</td>
+          <td>{{pay.payment_mode}}</td>
+          <td>{{pay.payment_date}}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </form>
+  </body>
+</html>

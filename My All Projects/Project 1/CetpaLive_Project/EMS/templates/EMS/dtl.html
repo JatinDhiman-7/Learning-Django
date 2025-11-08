@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DTL</title>
+  </head>
+  <body bgcolor="red">
+    <form method="post">
+      {% csrf_token %}
+      <h1>Example of DTL- Django Template Language.</h1>
+      <h3>Dummy Record of Customer</h3>
+      <!-- <h1>DTL-Django Template Language</h1>
+    {% if a == b %}
+    <h2>{{a}} is equal to {{b}}</h2>
+    {% else %}
+    <h1>{{a}} is not equal to {{b}}</h1>
+    {% endif %} -->
+      Enter No. of Customer:
+      <input type="text" name="txtNo" />
+      <button type="submit">Get Customer</button><br /><br />
+      <table bgcolor="yellow" border="3" width="60%">
+        <tr>
+          <th>S.NO.</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>MOBILE NO.</th>
+          <th>CITY</th>
+        </tr>
+        {% for cus in customer %}
+        <tr>
+          <td>1</td>
+          <td>{{cus.name}}</td>
+          <td>{{cus.age}}</td>
+          <td>{{cus.mobileno}}</td>
+          <td>{{cus.city}}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="5">
+            <h3 style="color: red; text-align: center; font-size: 80px">
+              No Customer Found! !
+            </h3>
+          </td>
+        </tr>
+        {% endfor %}
+      </table>
+    </form>
+  </body>
+</html>

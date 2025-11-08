@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <h2>Welcome to MY Calculator</h2>
+  <body bgcolor="powderblue">
+    <form method="post">
+      {% csrf_token %} Enter First Number:
+      <input type="text" name="txtFirst" value="{{a}}" /><br />
+      Enter Second Number:
+      <input type="text" name="txtSecond" value="{{b}}" /><br />
+      Sum of Two Number:
+      <input type="text" name="txtThird" value="{{res}}" /><br />
+      <button type="submit" name="btnSum">Sum</button>
+      <button type="submit" name="btnSub">Sub</button>
+      <button type="submit" name="btnMult">Mult</button>
+      <button type="submit" name="btnDiv">Div</button>
+      <button type="submit" name="btnRem">Rem</button>
+    </form>
+  </body>
+</html>
+<!-- 19 21:11 -->

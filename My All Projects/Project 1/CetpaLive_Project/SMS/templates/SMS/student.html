@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form method="post">
+      {% csrf_token %}
+      <h1>*****Course Wise Student Details****</h1>
+      Select Course:
+      <select name="txtcid" id="">
+        {% for course in courses %} {% if course.id == cid %}
+        <option value="{{course.id}}" selected>{{course.name}}</option>
+        {% else %}
+        <option value="{{course.id}}">{{course.name}}</option>
+        {% endif %} {% endfor %}
+      </select>
+      <button>Show Students</button>
+      <br />
+      <br />
+      <h3>We have following student in python {{c.name}} given below:</h3>
+      <table border="3" bgcolor="yellow" width="'40%">
+        <tr>
+          <th>S.No.</th>
+          <th>Name</th>
+        </tr>
+        <tr>
+          {% for stu in allstu%}
+          <td>{{forloop.counter}}</td>
+          <td>{{stu.name}}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="2">
+            <h2 style="color: red; text-align: center">No Student Enrolled!</h2>
+          </td>
+        </tr>
+        {% endfor %}
+      </table>
+    </form>
+  </body>
+</html>
+<!-- 25 51:39 -->

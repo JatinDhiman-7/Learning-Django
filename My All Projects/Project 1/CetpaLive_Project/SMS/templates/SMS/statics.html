@@ -1,0 +1,22 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Static</title>
+    <!-- <link
+      rel="stylesheet"
+      href="http://127.0.0.1:8000/static/SMS/css/demo.css"
+    /> -->
+    <link rel="stylesheet" href="{% static 'SMS/css/demo.css' %}" />
+  </head>
+  <body>
+    <h1>***Example of Static Files***</h1>
+    <img src="{% static 'SMS/image/img1.jpg'%}" alt="PIC" width="200px" />
+    <button onclick="msg()">Click ME!!!</button>
+  </body>
+  <script src="{% static 'SMS/js/myjs.js'%}"></script>
+</html>
+1:13

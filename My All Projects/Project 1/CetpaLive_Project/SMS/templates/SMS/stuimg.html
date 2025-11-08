@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student</title>
+  </head>
+  <body>
+    <h1>***SHOW STUDENT RECORD WITH IMAGE***</h1>
+    <table border="3" width="40%" bgcolor="cyan">
+      <tr>
+        <td>Name</td>
+        <td>{{stu.name}}</td>
+      </tr>
+      <tr>
+        <td>AGE</td>
+        <td>{{stu.age}}</td>
+      </tr>
+      <tr>
+        <td>MOBILE NUMBER</td>
+        <td>{{stu.mobileno}}</td>
+      </tr>
+      <tr>
+        <td>PIC</td>
+        <td>
+          <img src="{{stu.pic.url}}" alt="PIC" width="200px" height="200px" />
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+26
